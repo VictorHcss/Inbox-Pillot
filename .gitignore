@@ -1,0 +1,21 @@
+# Dependências (instaladas via pnpm install)
+node_modules/
+
+# Arquivos de build e cache
+dist/
+build/
+.next/
+.turbo/
+*.tsbuildinfo
+
+# Variáveis de ambiente com segredos
+.env
+.env.local
+.env.*.local
+
+# Logs e arquivos temporários do sistema
+*.log
+npm-debug.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
